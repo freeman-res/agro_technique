@@ -1,1 +1,1 @@
-Приложение: АгроТехника
+AgroTechnika - Agricultural management system
